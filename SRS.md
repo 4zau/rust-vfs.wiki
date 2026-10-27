@@ -2,7 +2,7 @@
 
 # 1. Authors
 
-Evgeny Sapronov, Kirill Batyaev, Semyon Shadrin, Ilya Yaroslavtsev
+Сапронов Евгений, Батяев Кирилл, Шадрин Семён, Ярославцев Илья 
 
 # 2. Introduction
 
