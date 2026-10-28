@@ -210,6 +210,10 @@ The MVP supports:
 2. The MVP must run as a standalone program without the kernel.
 3. The demonstration program, archive loading from disk, and tests may use 'std'.
 
+## Reliability
+
+1. The VFS will correctly check for valid paths and available files, and will return corresponding errors.
+
 ## Extensibility
 
 1. A new file system must be connectable by implementing the common interface and registering a prefix, without modifying VFS routing.
