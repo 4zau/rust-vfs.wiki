@@ -36,15 +36,15 @@ The MVP supports:
 
 ## Initialization Program
 
-**Role:** Prepares the standalone environment and connects file systems to the VFS.
+**Role:** Prepares the standalone environment and passes it to the VFS.
 
 **Goal:** Create a configured VFS instance that is available to clients.
 
 **Responsibilities:**
 
-- prepare file system instances;
+- register file system instances;
 - select their registration prefixes;
-- register the implementations with the VFS.
+- pass the implementations to the VFS.
 
 ## VFS Client
 
@@ -81,15 +81,15 @@ The MVP supports:
 
 **Actors:** Initialization program.
 
-**Goals:** Make a prepared file system accessible under the specified prefix.
+**Goals:** Make a prepared file system accessible for the VFS.
 
-**Precondition:** A file system instance has been created and implements the required operations.
+**Precondition:** A file system instance has been registered and supports the required operations.
 
 **Trigger condition:** The registration operation is called.
 
 **Main success scenario:**
 
-1. The program passes a file system instance and a prefix to the VFS.
+1. The program passes a file system  and a prefix to the VFS.
 2. The VFS validates the prefix.
 3. The VFS checks that no file system is already registered with the same prefix.
 4. The VFS stores the association between the prefix and the file system.
@@ -202,7 +202,7 @@ The MVP supports:
 
 1. The operation returns the corresponding error.
 
-# 7. Non-functional Requirements
+# 6. Non-functional Requirements
 
 ## Environment
 
