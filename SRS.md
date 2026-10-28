@@ -196,7 +196,7 @@ The MVP supports:
 
 **Alternative scenario “Empty buffer":**
 
-1. The operation returns `0` without changing the read position.
+1. The operation returns '0' without changing the read position.
 
 **Alternative scenario "Invalid descriptor or read error”:**
 
@@ -218,3 +218,4 @@ The MVP supports:
 
 1. A new file system must be connectable by implementing the common interface and registering a prefix, without modifying VFS routing.
 2. The VFS code must be separated from the demonstration program and archive-loading utilities.
+3. Architecture must allow future support for asynchronous operations without changing the public API. 
