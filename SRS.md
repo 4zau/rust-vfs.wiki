@@ -67,7 +67,6 @@ The MVP supports:
 
 **Responsibilities:**
 
-- locate objects by their paths within the file system;
 - return directory contents and metadata;
 - open files;
 - perform read and close operations;
@@ -123,8 +122,8 @@ The MVP supports:
 
 1. The client provides the absolute path of a directory.
 2. The VFS selects a file system based on the path prefix.
-3. The VFS forwards the path within that file system to the implementation.
-4. The implementation locates the directory and returns its entries.
+3. The VFS searches the path within that file system.
+4. The implementation locates the directories and returns their entries.
 5. The client receives the names and types of the directory’s immediate entries.
 
 **Alternative scenario "Empty directory":**
